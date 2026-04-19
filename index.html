@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Web & Mobile Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Valent</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="btn-nav">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <p class="greeting">Hello, I'm</p>
+            <h1 class="name">Valent <span class="wave">👋</span></h1>
+            <h2 class="subtitle">An Informatics student passionate about <br><span id="typing-text"></span><span class="cursor">|</span></h2>
+            <p class="desc">I build robust applications using Laravel and Flutter, with a strong focus on clean code, system efficiency, and intuitive user experiences.</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I am an Informatics student currently exploring the dynamic world of web and mobile application development.</p>
+                    <p>My core interest lies in backend development using <strong>Laravel</strong> and creating cross-platform mobile experiences with <strong>Flutter</strong>. I am constantly honing my skills through academic coursework and practical personal projects.</p>
+                    <p>Beyond writing code, I value software quality assurance, ensuring that the systems I build are not only functional but also secure, thoroughly tested, and highly reliable.</p>
+                </div>
+                <div class="about-visual">
+                    <div class="experience-card">
+                        <h3>Passionate Learner</h3>
+                        <p>Always exploring new tech stacks and best practices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills bg-light">
+        <div class="container reveal">
+            <h2 class="section-title">My Toolkit</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <ul class="skill-list">
+                        <li>Laravel (Intermediate)</li>
+                        <li>PHP & MySQL</li>
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>Bootstrap</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Mobile Development</h3>
+                    <ul class="skill-list">
+                        <li>Flutter (Basic)</li>
+                        <li>Dart</li>
+                        <li>Responsive UI Design</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Methodology</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>Software Quality Assurance</li>
+                        <li>Database Normalization</li>
+                        <li>RESTful APIs</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container reveal">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="assets/img/IMS.jpg" alt="Inventory Management System" class="project-img">
+                    <div class="project-info">
+                        <h3>Inventory Management System</h3>
+                        <p>A web-based application designed to streamline inventory tracking, manage stock levels, and handle basic business transactions.</p>
+                        <div class="tech-stack">
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                            <span>Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="assets/img/ACIS.jpg" alt="Animal Clinic System" class="project-img">
+                    <div class="project-info">
+                        <h3>Animal Clinic Information System</h3>
+                        <p>A comprehensive management platform featuring patient records, appointment scheduling, and software requirements specification (SRS) implementation.</p>
+                        <div class="tech-stack">
+                            <span>Laravel</span>
+                            <span>PHP</span>
+                            <span>UAT Testing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="assets/img/FTA.jpg" alt="Finance Tracker App" class="project-img">
+                    <div class="project-info">
+                        <h3>Finance Tracker App</h3>
+                        <p>A lightweight mobile application enabling users to seamlessly log daily incomes and expenses for better financial planning.</p>
+                        <div class="tech-stack">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Mobile UI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact bg-light">
+        <div class="container reveal">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="contact-sub">Have a project in mind or just want to say hi? My inbox is always open.</p>
+            <div class="contact-wrapper">
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <div class="input-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>Email</h4>
+                        <p><a href="mailto:valentino.chan-2024@vokasi.unair.ac.id" style="text-decoration: none;">valentino.chan-2024@vokasi.unair.ac.id</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>GitHub</h4>
+                        <p><a href="https://github.com/vxpal3n" target="_blank" style="text-decoration: none;">github.com/vxpal3n</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2 class="footer-logo">Valent.</h2>
+            <p>&copy; 2026 Valen - Portfolio Website. Built with passion.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
